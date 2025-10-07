@@ -4,7 +4,8 @@ import { RouterLink } from '@angular/router';
 @Component({
   selector: 'app-link-button',
   templateUrl: './link-button.component.html',
-  styleUrls: ['./link-button.component.css']
+  styleUrls: ['./link-button.component.css'],
+  standalone: false,
 })
 export class LinkButtonComponent {
 

@@ -7,7 +7,9 @@ import { InspectComponent } from './inspect/inspect.component';
 const routes: Routes = [
   { path: "", component: HomeComponent },
   { path: "inspect", component: InspectComponent },
-  { path: "duel", component: DuelComponent}
+  { path: "duel", component: DuelComponent},
+  { path: 'inspect/:username', component: InspectComponent },
+
 ];
 
 @NgModule({

@@ -10,4 +10,9 @@
   <br />
   <br />
   <button class="submit-button" (click)="onSubmit()">Inspect</button>
+
+</div>
+<app-results *ngIf="user" [user]="user"></app-results>
+<div *ngIf="error" style="color: red; text-align: center; margin-top: 20px;">
+  {{ error }}
 </div>

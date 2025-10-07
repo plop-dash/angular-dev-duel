@@ -1,5 +1,6 @@
 import { Injectable } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
+import UserDto from './app/models/userDto';
 
 const inspectUserUrl = 'http://localhost:3000/api/user/';
 const duelUsersUrl = 'http://localhost:3000/api/users?';
@@ -12,7 +13,7 @@ export class UserService {
   constructor(private http: HttpClient) { }
 
   async inspectUser(username = 'andrew') {
-    let data = await this.http.get(inspectUserUrl + username).toPromise();
+    let data = await this.http.get<UserDto>(inspectUserUrl + username).toPromise();
     console.log(data);
     return data;
   }

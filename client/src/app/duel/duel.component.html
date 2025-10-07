@@ -19,3 +19,22 @@
   <br />
   <button class="submit-button" (click)="onSubmit()">Duel</button>
 </div>
+
+<div *ngIf="userOne && userTwo" class="container">
+
+  <div>
+    <h2 style="text-align: center; color: green; visibility: {{ winner === 1 ? 'visible' : 'hidden' }}">
+      {{ userOne.username }} wins!
+    </h2>
+    <app-results [user]="userOne"></app-results>
+  </div>
+  <div>
+    <h2 style="text-align: center; color: red; visibility: {{ winner === 2 ? 'visible' : 'hidden' }}">
+    {{ userTwo.username }} wins!
+    </h2>
+    <app-results [user]="userTwo"></app-results>
+  </div>
+</div>
+<div *ngIf="error" style="color: red; text-align: center; margin-top: 20px;">
+  {{ error}}
+</div>
